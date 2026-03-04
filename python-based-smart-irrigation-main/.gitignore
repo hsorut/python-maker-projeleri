@@ -1,0 +1,19 @@
+# Derlenmiş dosyalar
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal ortam
+venv/
+env/
+ENV/
+.env
+
+# Thonny veya Editör dosyaları
+.idea/
+.vscode/
+
+# Python paketleme
+*.egg-info/
+dist/
+build/

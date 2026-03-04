@@ -1,0 +1,31 @@
+[Unit]
+Description=Raspberry Pi TFLite Nesne Tanima ve Sesli Uyari Sistemi
+After=multi-user.target
+# Eger kamera gec yukleniyorsa asagidaki satirlari aktif edebilirsiniz
+# Wants=camera.service
+
+[Service]
+Type=simple
+# Projenin oldugu klasoru tam yoluyla belirtmeniz gerekir (Asagidaki yolu kendi Pi'nize gore guncelleyin)
+WorkingDirectory=/home/pi/Pi-TFLite-Object-Alert-main
+
+# Eger virtual environment kullanmiyorsaniz direkt python3 olarak baslatabilirsiniz
+ExecStart=/usr/bin/python3 nesne_tanima.py
+# Veya sanal ortam kullaniyorsaniz (ornek):
+# ExecStart=/home/pi/Pi-TFLite-Object-Alert-main/venv/bin/python3 nesne_tanima.py
+
+# Uygulama cokerse veya kamera hatasi verip kapanirsa 10 saniye sonra sistem otomatik yeniden baslatir
+Restart=always
+RestartSec=10
+
+# Kullanici ayarlari (Pi'deki yetkili kullaniciniz 'pi' ise oyle kalsin, baska isimse onu yazin)
+User=pi
+Group=pi
+
+# Loglar journalctl tarafindan tutulurken cevre degiskenleri
+Environment=PYTHONUNBUFFERED=1
+# Eger pyttsx3 veya audio icin yetki sorunu yasarsaniz ekleyebilirsiniz:
+Environment="XDG_RUNTIME_DIR=/run/user/1000"
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Windows - macOS spesifik çöpler
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+
+# Thonny spesifik dosyalar
+.thonny/

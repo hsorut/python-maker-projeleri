@@ -1,0 +1,6 @@
+opencv-python-headless
+numpy
+pyttsx3
+pygame
+# TFLite Runtime kütüphanesi için kurulum adımlarına bakın (veya .whl ile kurun)
+# tflite-runtime

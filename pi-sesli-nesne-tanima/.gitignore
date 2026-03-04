@@ -1,0 +1,17 @@
+# Ses / gTTS geçici dosyaları
+*.mp3
+
+# Python cache dosyaları
+__pycache__/
+*.pyc
+
+# TFLite Model dosyaları (Büyük boyutlu oldukları için repoya eklenmez)
+*.tflite
+
+# Kullanıcıya özel etiket haritası
+labelmap.txt
+
+# Çevresel değişkenler ve ortamlar (opsiyonel ama standart)
+.env
+venv/
+env/
